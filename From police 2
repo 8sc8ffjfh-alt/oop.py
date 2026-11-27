@@ -1,0 +1,16 @@
+from p1 import Person, Employee, Criminal, Detainee
+emp = Employee( name:"ALi",
+crim = criminal( name:
+age: 35,(job:"Officer",
+"Ahmed",(age: 28,(crime:"Theft",
+det = Detainee( name:"Omar",(age:24,(reason:"Check",
+number: 101)
+case_number: 20)
+emp. show_employee_info()
+case_number: 303)
+crim.show_criminal_info()
+det.show_detainee_info()
+emp.set_job("Captain")
+crim.set_crime("Fraud")
+pint(emp,"| Total:",Person.get_total_persons()，"| Adult:", Person.is_adult(emp.age))
+print("case:", crim.case_number)l
